@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.18.1"
+  version: "1.18.2"
 
 package:
   name: gopass
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/gopasspw/gopass/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 069b257e4c7b90475131bb2b431e3f98633748e0f1eaa7eca9b084fafec49159
+  sha256: 27955f53f1edcb3d95da84fa67fe99f19d52d7dfd1284100c34df4a872b62427
 
 build:
   number: 0
